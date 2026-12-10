@@ -1,41 +1,41 @@
 #EXTM3U
-#EXTINF:-1, tvg-name="Always sunny in Philly" tvg-logo="https://image.tmdb.org/t/p/original/hCgjpW4eGVVubNevHzWeoispD4L.png"
+#EXTINF:-1, Always sunny in Philly tvg-logo="https://image.tmdb.org/t/p/original/hCgjpW4eGVVubNevHzWeoispD4L.png"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_asip.flv
-#EXTINF:-1, tvg-name="Big Bang Theory" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbZPHYq3xsaV4jRpTZJNuePdeh5EQPDcFy5au-dKJWg&s=10"
+#EXTINF:-1, Big Bang Theory tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbZPHYq3xsaV4jRpTZJNuePdeh5EQPDcFy5au-dKJWg&s=10"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_tbbtz.flv
-#EXTINF:-1, tvg-name="American Dad / Family Guy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/American_dad_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+#EXTINF:-1, American Dad / Family Guy tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/American_dad_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_crab.flv
-#EXTINF:-1, tvg-name="Rick & Morty" tvg-logo="https://image.tmdb.org/t/p/original/jJ8KQNE24GPYWp7IFRWhzkLz7M1.png"
+#EXTINF:-1, Rick & Morty tvg-logo="https://image.tmdb.org/t/p/original/jJ8KQNE24GPYWp7IFRWhzkLz7M1.png"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_ricardoandmortimer.flv
-#EXTINF:-1, tvg-name="Retro Wrestling" tvg-logo="https://prowrestlingtv.live/wp-content/uploads/2022/03/PWTV-Logo-3-1024x715.png"
+#EXTINF:-1, Retro Wrestling tvg-logo="https://prowrestlingtv.live/wp-content/uploads/2022/03/PWTV-Logo-3-1024x715.png"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_jetmetalman.flv
-#EXTINF:-1, tvg-name="The Office" tvg-logo="https://image.tmdb.org/t/p/original/9h5aA5FhdKSkpLI0JvD4NsJZqIh.png"
+#EXTINF:-1, The Office tvg-logo="https://image.tmdb.org/t/p/original/9h5aA5FhdKSkpLI0JvD4NsJZqIh.png"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_0ff1c3.flv
-#EXTINF:-1, tvg-name="Brooklyn Nine Nine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Brooklyn_Nine-Nine_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+#EXTINF:-1, Brooklyn Nine Nine tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Brooklyn_Nine-Nine_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_brkln99.flv
-#EXTINF:-1, tvg-name="Community" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKil8NvT0toBJV0gysRbOJ0rIz5Lh8FZkENjUgIQ0F&s=10"
+#EXTINF:-1, Community tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKil8NvT0toBJV0gysRbOJ0rIz5Lh8FZkENjUgIQ0F&s=10"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_c0mmun1ty.flv
-#EXTINF:-1, tvg-name="Park & Recs" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/Parks_and_Recreation_%28TV_series%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+#EXTINF:-1, Park & Recs tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/Parks_and_Recreation_%28TV_series%29_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_parknrcrtn.flv
-#EXTINF:-1, tvg-name="Law & Order SVU" tvg-logo="https://image.tmdb.org/t/p/original/iDUuDK7nCEgd4s9g7DuWpcfLag1.png"
+#EXTINF:-1, Law & Order SVU tvg-logo="https://image.tmdb.org/t/p/original/iDUuDK7nCEgd4s9g7DuWpcfLag1.png"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_svu.flv
-#EXTINF:-1, tvg-name="That 70's & 90's Show" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/That_%2770s_Show_logo.svg/1280px-That_%2770s_Show_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+#EXTINF:-1, That 70's & 90's Show tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/That_%2770s_Show_logo.svg/1280px-That_%2770s_Show_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_cyberbobz.flv
-#EXTINF:-1, tvg-name="WCW tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/WCW_%281988-1999%29_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+#EXTINF:-1, WCW tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/WCW_%281988-1999%29_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_exported.flv
-#EXTINF:-1, tvg-name="Trailer Park Boys" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Trailer_Park_Boys_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+#EXTINF:-1, Trailer Park Boys tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Trailer_Park_Boys_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mdufres1.flv
 
