@@ -10,10 +10,10 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_tbbtz.flv
 https://stream-cdn-iad3.vaughnsoft.net/play/live_crab.flv
 #EXTINF:-1, Rick & Morty
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_rickandmortimer.flv
+https://stream-cdn-iad3.vaughnsoft.net/play/live_ricardoandmortimer.flv
 #EXTINF:-1, Retro Wrestling
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_jetmalman.flv
+https://stream-cdn-iad3.vaughnsoft.net/play/live_jetmetalman.flv
 #EXTINF:-1, The Office
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_0ff1c3.flv
@@ -29,4 +29,19 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_parknrcrtn.flv
 #EXTINF:-1, Law & Order SVU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_svu.flv
+#EXTINF:-1, That 70's & 90's Show
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_cyberbobz.flv
+#EXTINF:-1, WCW
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_exported.flv
+#EXTINF:-1, Trailer Park Boys
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_mdufres1.flv
+
+
+
+
+
+
 
