@@ -1,40 +1,40 @@
 #EXTM3U
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/ykPGTfv52gBHMFEh9kjTuB6itqk.jpg", Always sunny in Philadelphia
+#EXTINF:0 CUID="1" tvg-name="Always sunny in Philadelphia" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/ykPGTfv52gBHMFEh9kjTuB6itqk.jpg" group-title="Empty name",Always sunny in Philadelphia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_asip.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/dmxhKzsRJ3YZyMlNqStqXHsgMM.jpg", Big Bang Theory
+#EXTINF:0 CUID="2" tvg-name="Big Bang Theory" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/dmxhKzsRJ3YZyMlNqStqXHsgMM.jpg" group-title="Empty name",Big Bang Theory
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_tbbtz.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/b2XLAyJKLnZWClMmzNieoa33Sf6.jpg", American Dad / Family Guy
+#EXTINF:0 CUID="3" tvg-name="American Dad / Family Guy" tvg-logo="https://image.tmdb.org/t/p/original/b2XLAyJKLnZWClMmzNieoa33Sf6.jpg" group-title="Empty name",American Dad / Family Guy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_crab.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/2jS5LyatFPXNm1PaYe63vKdSBCM.jpg", Rick & Morty
+#EXTINF:0 CUID="4" tvg-name="Rick & Morty" tvg-logo="https://image.tmdb.org/t/p/original/2jS5LyatFPXNm1PaYe63vKdSBCM.jpg" group-title="Empty name",Rick & Morty
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_ricardoandmortimer.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/d8rY9foYLCVvV1lOAnBY4RUVTnP.jpg", Retro Wrestling
+#EXTINF:0 CUID="5" tvg-name="Retro Wrestling" tvg-logo="https://image.tmdb.org/t/p/original/d8rY9foYLCVvV1lOAnBY4RUVTnP.jpg" group-title="Empty name",Retro Wrestling
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_jetmetalman.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/9fYzW4aFsrhMP20VKgQRjMjS6lF.jpg", The Office
+#EXTINF:0 CUID="6" tvg-name="The Office" tvg-logo="https://image.tmdb.org/t/p/original/9fYzW4aFsrhMP20VKgQRjMjS6lF.jpg" group-title="Empty name",The Office
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_0ff1c3.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/hgRMSOt7a1b8qyQR68vUixJPang.jpg", Brooklyn Nine Nine
+#EXTINF:0 CUID="7" tvg-name="Brooklyn Nine Nine" tvg-logo="https://image.tmdb.org/t/p/original/hgRMSOt7a1b8qyQR68vUixJPang.jpg" group-title="Empty name",Brooklyn Nine Nine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_brkln99.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/gGBYvEDispn1WaFqR20ppDMUGS7.jpg", Community
+#EXTINF:0 CUID="8" tvg-name="Community" tvg-logo="https://image.tmdb.org/t/p/original/gGBYvEDispn1WaFqR20ppDMUGS7.jpg" group-title="Empty name",Community
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_c0mmun1ty.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/xbV6oGDfplmB7dXItWWnjWb9pow.jpg", Park & Recs
+#EXTINF:0 CUID="9" tvg-name="Park & Recs" tvg-logo="https://image.tmdb.org/t/p/original/xbV6oGDfplmB7dXItWWnjWb9pow.jpg" group-title="Empty name",Park & Recs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_parknrcrtn.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/yzMQBlirydvKp4Zgr5FbXlsrRmw.jpg", Law & Order SVU
+#EXTINF:0 CUID="10" tvg-name="Law & Order SVU" tvg-logo="https://image.tmdb.org/t/p/original/yzMQBlirydvKp4Zgr5FbXlsrRmw.jpg" group-title="Empty name",Law & Order SVU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_svu.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/1rzL6DVmCSZ3jzLFon8mhYcRsUK.jpg", That 70's & 90's Show
+#EXTINF:0 CUID="11" tvg-name="That 70's & 90's Show" tvg-logo="https://image.tmdb.org/t/p/original/1rzL6DVmCSZ3jzLFon8mhYcRsUK.jpg" group-title="Empty name",That 70's & 90's Show
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_cyberbobz.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/4wxkWyoqOqaRgSwQiPOAXdF5FNL.jpg", WCW
+#EXTINF:0 CUID="12" tvg-name="WCW" tvg-logo="https://image.tmdb.org/t/p/original/4wxkWyoqOqaRgSwQiPOAXdF5FNL.jpg" group-title="Empty name",WCW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_exported.flv
-#EXTINF:-1, tvg-logo="https://image.tmdb.org/t/p/original/61iuaP0nn7M1CxVVym8BuecIxby.jpg", Trailer Park Boys
+#EXTINF:0 CUID="13" tvg-name="Trailer Park Boys" tvg-logo="https://image.tmdb.org/t/p/original/61iuaP0nn7M1CxVVym8BuecIxby.jpg" group-title="Empty name",Trailer Park Boys
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mdufres1.flv
