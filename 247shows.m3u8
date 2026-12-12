@@ -1,8 +1,8 @@
 #EXTM3U
-#EXTINF:0 CUID="1" tvg-name="Always sunny in Philadelphia" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/ykPGTfv52gBHMFEh9kjTuB6itqk.jpg",Always sunny in Philadelphia
+#EXTINF:0 CUID="1" tvg-name="It's Always sunny in Philadelphia" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/ykPGTfv52gBHMFEh9kjTuB6itqk.jpg",It's Always sunny in Philadelphia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_asip.flv
-#EXTINF:0 CUID="2" tvg-name="Big Bang Theory" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/dmxhKzsRJ3YZyMlNqStqXHsgMM.jpg",Big Bang Theory
+#EXTINF:0 CUID="2" tvg-name="The Big Bang Theory" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/dmxhKzsRJ3YZyMlNqStqXHsgMM.jpg",The Big Bang Theory
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_tbbtz.flv
 #EXTINF:0 CUID="3" tvg-name="American Dad / Family Guy" tvg-logo="https://image.tmdb.org/t/p/original/b2XLAyJKLnZWClMmzNieoa33Sf6.jpg",American Dad / Family Guy
@@ -65,10 +65,10 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_celestialgliding.flv
 #EXTINF:0 CUID="1" tvg-name="Two and a Half Men" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/yB744IfslAPn2JumiPEzEKdOvPg.jpg",Two and a Half Men
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_ashtonless.flv
-#EXTINF:0 CUID="1" tvg-name="Dukes Of Hazzard" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/86Q2ocF025veIbmomJ53zsGqQ7Q.jpg",Dukes Of Hazzard
+#EXTINF:0 CUID="1" tvg-name="The Dukes Of Hazzard" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/86Q2ocF025veIbmomJ53zsGqQ7Q.jpg",The Dukes Of Hazzard
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_dukes.flv
-#EXTINF:0 CUID="1" tvg-name="Golden Girls" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/6fjpCux2prZN9qaw6XNwxDRuuMR.jpg",Golden Girls
+#EXTINF:0 CUID="1" tvg-name="The Golden Girls" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/6fjpCux2prZN9qaw6XNwxDRuuMR.jpg",The Golden Girls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_goldengirlsfan.flv
 #EXTINF:0 CUID="1" tvg-name="The X-Files" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/hBTG9SNIOVKHPS4T1XunGTMeyH3.jpg",The X-Files
@@ -77,7 +77,7 @@ https://stream-cdn-iad3.vaughnsoft.net/play/secureteam10.flv
 #EXTINF:0 CUID="1" tvg-name="Everybody Loves Raymond" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/99Qp69ACeeIZSePx57XWonV0lf2.jpg",Everybody Loves Raymond
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_elray.flv
-#EXTINF:0 CUID="1" tvg-name="King Of Queens" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",King Of Queens
+#EXTINF:0 CUID="1" tvg-name="The King Of Queens" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",The King Of Queens
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_dough.flv
 #EXTINF:0 CUID="1" tvg-name="Married With Children" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/yadeZxHz8ukSbrvIxFBJH3ZiUld.jpg",Married With Children
