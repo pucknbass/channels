@@ -59,3 +59,12 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_e4rl.flv
 #EXTINF:0 CUID="1" tvg-name="MXC" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/132ZYuUqZ26Hw7LNMVfJ44RQotO.jpg",MXC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mxc.flv
+#EXTINF:0 CUID="1" tvg-name="South Park" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/fgRCZiN3igJqtIAXrBm9S7BwLVp.jpg",South Park
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_celestialgliding.flv
+#EXTINF:0 CUID="1" tvg-name="Two and a Half Men" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/yB744IfslAPn2JumiPEzEKdOvPg.jpg",Two and a Half Men
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_ashtonless.flv
+#EXTINF:0 CUID="1" tvg-name="Dukes Of Hazzard" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/86Q2ocF025veIbmomJ53zsGqQ7Q.jpg",Dukes Of Hazzard
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_dukes.flv
