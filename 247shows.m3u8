@@ -83,3 +83,12 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_dough.flv
 #EXTINF:-1 tvg-name="Married With Children" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/yadeZxHz8ukSbrvIxFBJH3ZiUld.jpg",Married With Children
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mwc.flv
+#EXTINF:-1 tvg-name="Whose Line Is It Anyways" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/kuRhXc42nCQU4AiQ8EnZx9lpPcU.jpg",Whose Line Is It Anyways
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_lhose_wine.flv
+#EXTINF:-1 tvg-name="Home Improvement" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/sa3J2ZXeg7TiziuXGyfz99HdYDS.jpg",Home Improvement
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_tims_grunt.flv
+#EXTINF:-1 tvg-name="Arrested Development" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/xUvVgYjO2DWUWVXHyEiBtm6vu53.jpg",Arrested Development
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
+https://stream-cdn-iad3.vaughnsoft.net/play/live_4rrdev.flv
