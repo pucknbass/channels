@@ -11,7 +11,7 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_crab.flv
 #EXTINF:-1 tvg-name="Rick & Morty" tvg-logo="https://image.tmdb.org/t/p/original/2jS5LyatFPXNm1PaYe63vKdSBCM.jpg",Rick & Morty
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_ricardoandmortimer.flv
-#EXTINF:-1 tvg-name="Retro Wrestling" tvg-logo="https://image.tmdb.org/t/p/original/tFihOGyaUsSd6ROKTtblVnbzVzY.jpg",Retro Wrestling 1
+#EXTINF:-1 tvg-name="Retro Wrestling 1" tvg-logo="https://image.tmdb.org/t/p/original/tFihOGyaUsSd6ROKTtblVnbzVzY.jpg",Retro Wrestling 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_jetmetalman.flv
 #EXTINF:-1 tvg-name="The Office" tvg-logo="https://image.tmdb.org/t/p/original/9fYzW4aFsrhMP20VKgQRjMjS6lF.jpg",The Office
