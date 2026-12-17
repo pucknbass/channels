@@ -62,33 +62,9 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_mxc.flv
 #EXTINF:-1 tvg-name="South Park" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/fgRCZiN3igJqtIAXrBm9S7BwLVp.jpg",South Park
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_celestialgliding.flv
-#EXTINF:-1 tvg-name="Two and a Half Men" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/yB744IfslAPn2JumiPEzEKdOvPg.jpg",Two and a Half Men
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_ashtonless.flv
-#EXTINF:-1 tvg-name="The Dukes Of Hazzard" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/86Q2ocF025veIbmomJ53zsGqQ7Q.jpg",The Dukes Of Hazzard
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_dukes.flv
-#EXTINF:-1 tvg-name="The Golden Girls" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/6fjpCux2prZN9qaw6XNwxDRuuMR.jpg",The Golden Girls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_goldengirlsfan.flv
 #EXTINF:-1 tvg-name="The X-Files" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/hBTG9SNIOVKHPS4T1XunGTMeyH3.jpg",The X-Files
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/secureteam10.flv
-#EXTINF:-1 tvg-name="Everybody Loves Raymond" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/99Qp69ACeeIZSePx57XWonV0lf2.jpg",Everybody Loves Raymond
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_elray.flv
-#EXTINF:-1 tvg-name="The King Of Queens" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",The King Of Queens
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_dough.flv
-#EXTINF:-1 tvg-name="Married With Children" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/yadeZxHz8ukSbrvIxFBJH3ZiUld.jpg",Married With Children
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_mwc.flv
-#EXTINF:-1 tvg-name="Whose Line Is It Anyways" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/kuRhXc42nCQU4AiQ8EnZx9lpPcU.jpg",Whose Line Is It Anyways
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_lhose_wine.flv
-#EXTINF:-1 tvg-name="Home Improvement" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/sa3J2ZXeg7TiziuXGyfz99HdYDS.jpg",Home Improvement
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-https://stream-cdn-iad3.vaughnsoft.net/play/live_tims_grunt.flv
 #EXTINF:-1 tvg-name="Arrested Development" tvg-id="epg.us" tvg-logo="https://image.tmdb.org/t/p/original/xUvVgYjO2DWUWVXHyEiBtm6vu53.jpg",Arrested Development
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
 https://stream-cdn-iad3.vaughnsoft.net/play/live_4rrdev.flv
